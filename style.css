@@ -1,0 +1,68 @@
+/*
+Theme Name: Phenix Starter
+Theme URI: https://phenixthemes.com/phenix-starter/
+Author: Phenix Themes
+Author URI: https://phenixthemes.com
+Description: Phenix Starter is a clean block theme for business sites, studios and blogs. It ships ready-made pages (home, about, services, contact) and section patterns: heroes, features, pricing, testimonials, FAQ, team, stats and calls to action. It works with the core blocks on its own, supports right-to-left languages with an Arabic style, and pairs with the free Phenix Blocks plugin for layout, slider, menu and query blocks.
+Requires at least: 6.8
+Tested up to: 7.2
+Requires PHP: 8.0
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: phenix-starter
+Tags: one-column, wide-blocks, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, rtl-language-support, style-variations, template-editing, threaded-comments, translation-ready, blog, portfolio
+*/
+
+/*
+ * Theme styles live in theme.json. This file holds only what theme.json cannot express.
+ */
+
+/* Keyboard focus that stays visible on every background */
+:where(a, button, input, select, textarea, summary):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* FAQ disclosure marker */
+.wp-block-details summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+/* Card: a group block style (Styles panel > Card) */
+.wp-block-group.is-style-phenix-card {
+	background-color: var(--wp--preset--color--component-bg-lvl-1);
+	border: 1px solid var(--wp--preset--color--gray-offwhite);
+	border-radius: 0.75rem;
+	overflow: hidden;
+}
+
+/* Pricing list without bullets */
+.is-style-phenix-checklist {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.is-style-phenix-checklist li {
+	padding-inline-start: 1.75em;
+	position: relative;
+}
+
+.is-style-phenix-checklist li::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: 0.2em;
+	top: 0.55em;
+	width: 0.7em;
+	height: 0.4em;
+	border-left: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: rotate(-45deg);
+	color: var(--wp--preset--color--primary-hvr);
+}
+
+/* Badge: a short label above headings and on cards */
+.phenix-starter-badge {
+	width: fit-content;
+}

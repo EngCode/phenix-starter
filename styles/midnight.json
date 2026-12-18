@@ -1,0 +1,106 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Midnight",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "background",
+					"color": "#0E1116",
+					"name": "Background"
+				},
+				{
+					"slug": "text",
+					"color": "#E6EAF0",
+					"name": "Text"
+				},
+				{
+					"slug": "primary",
+					"color": "#1F6FEB",
+					"name": "Primary"
+				},
+				{
+					"slug": "primary-hvr",
+					"color": "#7CC6FF",
+					"name": "Primary Hover"
+				},
+				{
+					"slug": "primary-dark",
+					"color": "#0B1F3A",
+					"name": "Primary Dark"
+				},
+				{
+					"slug": "primary-txt",
+					"color": "#FFFFFF",
+					"name": "Primary Text"
+				},
+				{
+					"slug": "primary-offwhite",
+					"color": "#16202C",
+					"name": "Primary Offwhite"
+				},
+				{
+					"slug": "secondary",
+					"color": "#F8C25B",
+					"name": "Secondary"
+				},
+				{
+					"slug": "secondary-txt",
+					"color": "#1C1C1C",
+					"name": "Secondary Text"
+				},
+				{
+					"slug": "secondary-offwhite",
+					"color": "#3A3020",
+					"name": "Secondary Offwhite"
+				},
+				{
+					"slug": "dark",
+					"color": "#F2F4F7",
+					"name": "Dark"
+				},
+				{
+					"slug": "gray",
+					"color": "#A3ADBA",
+					"name": "Gray"
+				},
+				{
+					"slug": "gray-offwhite",
+					"color": "#2A313B",
+					"name": "Gray Offwhite"
+				},
+				{
+					"slug": "component-bg-lvl-1",
+					"color": "#161B22",
+					"name": "Surface"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--primary-hvr)"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--primary)",
+					"text": "var(--wp--preset--color--primary-txt)"
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--primary-dark)"
+					}
+				},
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--primary-dark)"
+					}
+				}
+			}
+		}
+	}
+}
