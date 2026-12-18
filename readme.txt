@@ -27,7 +27,7 @@ The theme pairs with the free Phenix Blocks plugin, which adds layout, slider, m
 
 = Does the theme need a plugin? =
 
-No. Every template and pattern uses core blocks. The Phenix Blocks plugin is optional and adds more blocks.
+No. Every template and pattern uses core blocks. The free Phenix Blocks plugin is recommended: with it active, the new-page list offers its pages built from Phenix blocks (sliders, menus, popups, query grids), and Data Manager → Import/Export can install demo content (a Services section, sample posts and the pages). The theme shows a notice about it that you can dismiss.
 
 = Does it support right-to-left languages? =
 
