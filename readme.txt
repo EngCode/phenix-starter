@@ -31,7 +31,7 @@ No. Every template and pattern uses core blocks. The Phenix Blocks plugin is opt
 
 = Does it support right-to-left languages? =
 
-Yes. Layouts follow the site direction, and the Arabic style variation switches the fonts to Beiruti.
+Yes. Layouts follow the site direction, and the Arabic style variation switches the fonts to Tajawal.
 
 == Changelog ==
 
@@ -55,15 +55,15 @@ GNU General Public License for more details.
 
 This theme bundles the following third-party resources:
 
-Manrope Font
-Copyright (c) 2018 The Manrope Project Authors
+Poppins Font
+Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://github.com/sharanda/manrope
+Source: https://fonts.google.com/specimen/Poppins
 
-Beiruti Font
-Copyright The Beiruti Project Authors
+Tajawal Font
+Copyright 2018 Boutros International (http://www.boutrosfonts.com)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://github.com/googlefonts/beiruti
+Source: https://fonts.google.com/specimen/Tajawal
 
 Images
 All images in assets/images (hero.svg, about.svg, avatar-1.svg to avatar-4.svg, placeholder.svg) and screenshot.png were made for this theme.

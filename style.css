@@ -66,3 +66,9 @@ Tags: one-column, wide-blocks, block-patterns, block-styles, custom-colors, cust
 .phenix-starter-badge {
 	width: fit-content;
 }
+
+/* Phenix Blocks CSS sets .entry-content { padding: 0 !important }: keep the root padding on the post content */
+.wp-block-post-content.has-global-padding {
+	padding-right: var(--wp--style--root--padding-right) !important;
+	padding-left: var(--wp--style--root--padding-left) !important;
+}
